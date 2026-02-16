@@ -1,0 +1,9 @@
+lockbit.io
+polkit.org
+revil.org
+kerberoast.org
+mishandle.org
+unhandle.org
+cobaltstrike.org
+johntheripper.org
+metasploit.io
